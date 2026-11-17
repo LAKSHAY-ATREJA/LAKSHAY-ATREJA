@@ -49,7 +49,7 @@ Selected work across backend engineering, cloud systems, applied AI and computer
 
 ### Computer vision & research
 
-- **[Fluid Dynamics Video Analysis](https://github.com/LAKSHAY-ATREJA/Fluid-Dynamics-Video-Analysis-Application)** — OpenCV/PyQt5 desktop application estimating calibrated water velocities from video with Farnebäck optical flow and shape-from-shading.
+- **[Fluid Dynamics Video Analysis](https://github.com/LAKSHAY-ATREJA/Fluid-Dynamics-Video-Analysis-Application)** — Research-oriented OpenCV/PyQt application with deterministic optical-flow benchmarks, explicit spatial calibration, and inspectable error metrics; SfS and dam-specific corrections are opt-in experiments, with no public real-water accuracy claim.
 - My honours thesis explored **Gaussian Splatting hole repair and provenance visualisation**, combining 3D reconstruction, computer vision, and generative inpainting. The thesis is not currently linked to a public repository here.
 
 ### Additional machine learning projects

@@ -19,9 +19,9 @@ These levels rank what to show first for graduate software/backend/cloud roles. 
 | 6 | [APISentinel](APISentinel) | Go resilience gateway with per-client token-bucket limits, a half-open circuit breaker, upstream timeouts, correlation IDs, race-tested concurrency and a live HTTP demo. |
 | 7 | [Document Intelligence Platform](https://github.com/LAKSHAY-ATREJA/Document-Intelligence-Platform) | Multi-PDF analysis for summaries, entity extraction, document comparison, and source-attributed Q&A using LangChain and FAISS. |
 | 8 | [RAG Eval Kit](https://github.com/LAKSHAY-ATREJA/RAG-Eval-Kit) | Dependency-light retrieval evaluation library and CLI with standard ranking metrics, retriever comparison, automated tests, and JSON/CSV export. |
-| 9 | [Fluid Dynamics Video Analysis](https://github.com/LAKSHAY-ATREJA/Fluid-Dynamics-Video-Analysis-Application) | Computer-vision desktop app combining optical flow and shape-from-shading to estimate calibrated water velocities from video. |
+| 9 | [Fluid Dynamics Video Analysis](https://github.com/LAKSHAY-ATREJA/Fluid-Dynamics-Video-Analysis-Application) | Research-oriented computer-vision application with deterministic optical-flow benchmarks, explicit calibration, and measured error; SfS and dam-specific corrections are opt-in experiments without public real-water validation. |
 
-For **backend/API applications**, lead with 1–2 and 4–5. For **cloud/platform/SRE applications**, promote 3–5. For **applied AI/RAG**, move 6–7 up. For **computer vision**, lead with 8.
+For **backend/API applications**, lead with 1–2 and 4–5. For **cloud/platform/SRE applications**, promote 3–5. For **applied AI/RAG**, promote 7–8. For **computer vision**, lead with 9.
 
 ### Level B — Role-specific supporting projects
 
