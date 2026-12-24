@@ -63,7 +63,7 @@ Selected work across backend engineering, cloud systems, applied AI and computer
 
 ## Engineering Experience
 
-At **CBRE Digital & Technology**, I worked on a production document-intelligence pipeline used across 1,000+ valuation documents, helping reduce processing time from more than four hours to under 15 minutes (approximately 94%).
+At **CBRE Digital & Technology**, I was part of the AI/ML team that built a production RAG document-intelligence pipeline on AWS with Textract, FAISS and LangChain, over 1,000+ valuation documents.
 
 ## What I am building around
 
